@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jory Store | سفر وسياحة</title>
+<meta name="description" content="باقات سفر وسياحة متكاملة من Jory Store: طيران وفنادق وجولات بأسعار واضحة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { sans: ['Cairo', 'sans-serif'] },
+    colors: {
+      navy: '#14305A',   /* كحلي اللوجو الداكن */
+      steel: '#1F4A82',  /* أزرق اللوجو */
+      sky: '#D4A95F',    /* ذهبي اللوجو */
+      mist: '#F6F2EA',   /* خلفية دافئة فاتحة */
+      slate2: '#5B6B7F'
+    }
+  } }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { font-family: 'Cairo', sans-serif; color: #14305A; }
+  .hero-bg {
+    background:
+      radial-gradient(60% 80% at 15% 20%, rgba(212,169,95,.22), transparent 70%),
+      linear-gradient(135deg, #14305A 0%, #1F4A82 100%);
+  }
+  .pattern { opacity: .12; }
+  :focus-visible { outline: 3px solid #D4A95F; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body class="bg-white">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 380 110">
+  <path d="M82 22 A40 40 0 1 0 92 78" fill="none" stroke="#1F4A82" stroke-width="9" stroke-linecap="round"/>
+  <path d="M8 66 C20 40 48 34 70 44" fill="none" stroke="#C49A53" stroke-width="7" stroke-linecap="round"/>
+  <path d="M14 76 C30 52 56 48 74 52" fill="none" stroke="#C49A53" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <path d="M20 86 C38 64 60 60 76 60" fill="none" stroke="#C49A53" stroke-width="3.5" stroke-linecap="round" opacity=".6"/>
+  <g transform="translate(70 36) rotate(45) scale(2.7) translate(-12 -12)">
+    <path fill="#1F4A82" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+  </g>
+  <text x="250" y="64" text-anchor="middle" font-family="Cairo, Tahoma, Arial, sans-serif" font-weight="900" font-size="46" fill="#1F4A82">جوري استور</text>
+  <text x="250" y="92" text-anchor="middle" font-family="Cairo, Tahoma, Arial, sans-serif" font-weight="700" font-size="19" fill="#C49A53">سفر وسياحة</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4ZTg3YTg5Yy1hZmNjLTQ4OWUtOWRhNS0yYTQxOTQzMTU3Y2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAlV40BcjW/3UBu7Ae7p+gEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmOTc4MzIxMy02ZmI1LTRlYjgtOGE4OS0zODA0MWY5YTc0Y2VscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJQMezIHY6iyGo6WL3WAD9AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDN/saAZJ49rZcYDcOXanpl8BwsflEaZUIXD63z9wcBykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCcBNTc6B/VkBZtdya4gDPkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICXZwOu7Q1MIe9k7CNkpBjK8RLUt/O5iex490zA5lCi2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQSRZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhlODdhODljLWFmY2MtNDg5ZS05ZGE1LTJhNDE5NDMxNTdjYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjkxNDRlZDgwLTVmMzUtNDhhYi04YWI3LWFkNzNlNWQwMmEyMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAM3+xoBknj2tlxgNw5dqemXwHCx+URplQhcPrfP3BwHKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSDNFOivOClZd5FGplU+ufZS1IgZ1t8auBjmbugUgx5OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLuBT6tsy+v4t3PuQid47hcJCAwtM1E+92wOl4hCTryl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGn1QMlxgGsZo5WV3t3juc2qg2QYMSClpL9cbdojj08Z9DmlcBeWElXlHh12XiCKoT98z8tSEZduHIuDnGWy7Wo=</c2pa:manifest></metadata></symbol></svg>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center shrink-0" aria-label="جوري استور"><svg class="h-12 w-auto" viewBox="0 0 380 110" role="img" aria-label="جوري استور"><use href="#logo"/></svg></a>
+    <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate2">
+      <a href="#home" class="hover:text-steel">الرئيسية</a>
+      <a href="#packages" class="hover:text-steel">الباقات</a>
+      <a href="#umrah" class="hover:text-steel">العمرة</a>
+      <a href="#why" class="hover:text-steel">لماذا نحن</a>
+      <a href="#reviews" class="hover:text-steel">آراء المسافرين</a>
+      <a href="#contact" class="hover:text-steel">تواصل معنا</a>
+    </nav>
+    <a href="#booking" class="bg-steel hover:bg-navy text-white text-sm font-bold px-5 py-2.5 rounded-lg transition-colors">احجز رحلتك</a>
+  </div>
+</header>
+
+<!-- البانر -->
+<section id="home" class="hero-bg relative overflow-hidden text-white">
+  <svg class="pattern absolute inset-0 w-full h-full" aria-hidden="true">
+    <defs>
+      <pattern id="star" width="80" height="80" patternUnits="userSpaceOnUse">
+        <path d="M40 6 L48 24 L68 18 L58 36 L74 48 L54 52 L52 72 L40 58 L28 72 L26 52 L6 48 L22 36 L12 18 L32 24 Z" fill="none" stroke="#D4A95F" stroke-width="1.2"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#star)"/>
+  </svg>
+  <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28">
+    <div class="max-w-2xl">
+      <p class="inline-block bg-white/10 border border-white/20 text-sky text-sm font-semibold px-4 py-1.5 rounded-full mb-6">سفر وسياحة بلا عناء</p>
+      <h1 class="text-4xl md:text-6xl font-black leading-tight mb-5">اكتشف أجمل وجهات العالم<br>بأسعار تناسبك</h1>
+      <p class="text-lg text-slate-200 leading-8 mb-8">تذاكر طيران وفنادق مختارة وجولات سياحية في باقة واحدة بسعر واضح من Jory Store.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#packages" class="bg-sky text-navy hover:bg-white font-bold px-7 py-3 rounded-lg transition-colors">استعرض العروض</a>
+        <a href="#contact" class="border border-white/40 hover:bg-white/10 font-bold px-7 py-3 rounded-lg transition-colors">تواصل معنا الآن</a>
+      </div>
+      <p class="mt-8 text-sm text-slate-300">تأكيد سريع للحجز · دعم عبر واتساب · أسعار شاملة</p>
+    </div>
+  </div>
+</section>
+
+<!-- الباقات -->
+<section id="packages" class="bg-mist py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-black mb-3">أشهر الباقات السياحية</h2>
+      <p class="text-slate2">اختر وجهتك ومدة رحلتك، والأسعار للشخص الواحد.</p>
+    </div>
+    <div id="pkgGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </div>
+</section>
+
+<!-- عروض العمرة -->
+<section id="umrah" class="py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-sky/20 text-navy text-sm font-bold px-4 py-1.5 rounded-full mb-4">عروض خاصة</span>
+      <h2 class="text-3xl md:text-4xl font-black mb-3">باقات العمرة</h2>
+      <p class="text-slate2">رحلة عمرة متكاملة بفنادق قريبة من الحرمين، والأسعار للشخص الواحد.</p>
+    </div>
+    <div id="umrahGrid" class="grid md:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- لماذا نحن -->
+<section id="why" class="py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-black mb-3">لماذا تسافر معنا؟</h2>
+      <p class="text-slate2">نهتم بالتفاصيل حتى تكون رحلتك مريحة من أول يوم.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="flex gap-4 p-6 rounded-xl border border-slate-200">
+        <div class="w-12 h-12 shrink-0 rounded-lg bg-mist text-steel grid place-items-center">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+        </div>
+        <div><h3 class="font-bold text-lg mb-1">فنادق مختارة بعناية</h3><p class="text-slate2 leading-7">نحجز لك فنادق ومنتجعات بتقييمات عالية وفي مواقع مميزة.</p></div>
+      </div>
+      <div class="flex gap-4 p-6 rounded-xl border border-slate-200">
+        <div class="w-12 h-12 shrink-0 rounded-lg bg-mist text-steel grid place-items-center">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M2 16l20-8-8 14-3-6-9 0z"/></svg>
+        </div>
+        <div><h3 class="font-bold text-lg mb-1">تذاكر وتنقلات مضمونة</h3><p class="text-slate2 leading-7">طيران ونقل من المطار وإليه وتنقلات داخلية ضمن الباقة.</p></div>
+      </div>
+      <div class="flex gap-4 p-6 rounded-xl border border-slate-200">
+        <div class="w-12 h-12 shrink-0 rounded-lg bg-mist text-steel grid place-items-center">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3a4 4 0 100 8 4 4 0 000-8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        </div>
+        <div><h3 class="font-bold text-lg mb-1">جولات وبرامج سياحية</h3><p class="text-slate2 leading-7">برنامج يومي منظم مع مرشد سياحي يرافقك.</p></div>
+      </div>
+      <div class="flex gap-4 p-6 rounded-xl border border-slate-200">
+        <div class="w-12 h-12 shrink-0 rounded-lg bg-mist text-steel grid place-items-center">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0116 0v4a2 2 0 01-2 2h-1v-6h3M4 13v4a2 2 0 002 2h1v-6H4"/></svg>
+        </div>
+        <div><h3 class="font-bold text-lg mb-1">دعم على مدار الساعة</h3><p class="text-slate2 leading-7">فريقنا متاح عبر الاتصال أو واتساب قبل السفر وأثناءه.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الأرقام -->
+<section class="bg-navy text-white py-14">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-3 gap-4 text-center">
+    <div><div class="text-3xl md:text-5xl font-black text-sky">+10</div><div class="text-sm md:text-base text-slate-300 mt-1">سنوات خبرة</div></div>
+    <div><div class="text-3xl md:text-5xl font-black text-sky">+5,000</div><div class="text-sm md:text-base text-slate-300 mt-1">مسافر سعيد</div></div>
+    <div><div class="text-3xl md:text-5xl font-black text-sky">4.9/5</div><div class="text-sm md:text-base text-slate-300 mt-1">تقييم العملاء</div></div>
+  </div>
+</section>
+
+<!-- الآراء -->
+<section id="reviews" class="py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-black mb-3">آراء المسافرين</h2>
+      <p class="text-slate2">تجارب حقيقية من سافروا معنا.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <figure class="p-6 rounded-xl border border-slate-200">
+        <div class="text-amber-500 mb-3" aria-label="5 من 5">★★★★★</div>
+        <blockquote class="text-slate2 leading-7 mb-4">رحلة منظمة وممتازة إلى إسطنبول، كل شيء كان مرتباً من الاستقبال حتى العودة.</blockquote>
+        <figcaption class="font-bold">أحمد المري</figcaption>
+      </figure>
+      <figure class="p-6 rounded-xl border border-slate-200">
+        <div class="text-amber-500 mb-3" aria-label="5 من 5">★★★★★</div>
+        <blockquote class="text-slate2 leading-7 mb-4">سافرنا مع عائلتي إلى ماليزيا وكانت الفنادق والجولات رائعة جداً.</blockquote>
+        <figcaption class="font-bold">سارة عبد الله</figcaption>
+      </figure>
+      <figure class="p-6 rounded-xl border border-slate-200">
+        <div class="text-amber-500 mb-3" aria-label="5 من 5">★★★★★</div>
+        <blockquote class="text-slate2 leading-7 mb-4">خدمة ممتازة في دبي، أسعار مناسبة وبدون رسوم مخفية، وردّوا بسرعة.</blockquote>
+        <figcaption class="font-bold">خالد العتيبي</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- نموذج الحجز -->
+<section id="booking" class="bg-mist py-16 md:py-20">
+  <div class="max-w-xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <h2 class="text-3xl md:text-4xl font-black mb-3">احجز رحلتك القادمة الآن</h2>
+      <p class="text-slate2">أرسل بياناتك وسنرد عليك عبر واتساب خلال دقائق.</p>
+    </div>
+    <form id="bookForm" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 space-y-5" novalidate>
+      <div>
+        <label for="name" class="block font-semibold mb-1.5">الاسم الكامل</label>
+        <input id="name" required class="w-full border border-slate-300 rounded-lg px-4 py-3 focus:border-steel focus:outline-none" placeholder="اكتب اسمك الكامل">
+      </div>
+      <div>
+        <label for="phone" class="block font-semibold mb-1.5">رقم الواتساب</label>
+        <input id="phone" type="tel" inputmode="tel" required dir="ltr" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-right focus:border-steel focus:outline-none" placeholder="05xxxxxxxx">
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label for="pkg" class="block font-semibold mb-1.5">الوجهة المطلوبة</label>
+          <select id="pkg" required class="w-full border border-slate-300 rounded-lg px-4 py-3 bg-white focus:border-steel focus:outline-none"></select>
+        </div>
+        <div>
+          <label for="count" class="block font-semibold mb-1.5">عدد المسافرين</label>
+          <select id="count" class="w-full border border-slate-300 rounded-lg px-4 py-3 bg-white focus:border-steel focus:outline-none">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 أو أكثر</option>
+          </select>
+        </div>
+      </div>
+      <p id="err" class="text-red-600 text-sm hidden">أدخل الاسم ورقم الواتساب لإرسال الطلب.</p>
+      <button type="submit" class="w-full bg-steel hover:bg-navy text-white font-bold py-3.5 rounded-lg transition-colors">أرسل الطلب عبر واتساب</button>
+      <p class="text-center text-xs text-slate2">بياناتك تُستخدم للتواصل معك بخصوص الحجز فقط.</p>
+    </form>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer id="contact" class="bg-navy text-slate-300 pt-14 pb-8">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="inline-block bg-white rounded-lg px-3 py-2 mb-4"><svg class="h-10 w-auto" viewBox="0 0 380 110" role="img" aria-label="جوري استور"><use href="#logo"/></svg></div>
+      <p class="leading-7">باقات سفر وسياحة واضحة الأسعار وتنظيم يعتمد عليه.</p>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-4">روابط سريعة</h3>
+      <ul class="space-y-2">
+        <li><a href="#home" class="hover:text-white">الرئيسية</a></li>
+        <li><a href="#packages" class="hover:text-white">الباقات</a></li>
+        <li><a href="#why" class="hover:text-white">لماذا نحن</a></li>
+        <li><a href="#booking" class="hover:text-white">احجز الآن</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-4">تواصل معنا</h3>
+      <ul class="space-y-2">
+        <li>هاتف وواتساب: <a href="tel:+249966248927" dir="ltr" class="hover:text-white">+249 966 248 927</a></li>
+        <li>البريد: <a href="mailto:hajereltayeb4@gmail.com" dir="ltr" class="hover:text-white break-all">hajereltayeb4@gmail.com</a></li>
+        <li>العنوان: السودان - الخرطوم - بحري</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-4 mt-10 pt-6 border-t border-white/10 text-sm text-center">© 2026 Jory Store. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+  // ===== عدّل هذه البيانات فقط =====
+  const WHATSAPP = "249966248927"; // الرقم بصيغة دولية بدون + أو أصفار بادئة (249 = السودان)
+  const PACKAGES = [
+    { name: "إسطنبول - تركيا",       days: "7 أيام / 6 ليالٍ",  price: 2400, items: ["طيران مباشر", "فندق 5 نجوم", "جولات يومية"] },
+    { name: "كوالالمبور - ماليزيا",  days: "8 أيام / 7 ليالٍ",  price: 2950, items: ["طيران", "منتجع فاخر", "تذاكر سياحية"] },
+    { name: "دبي - الإمارات",        days: "5 أيام / 4 ليالٍ",  price: 1950, items: ["طيران مباشر", "فندق 5 نجوم", "جولة تسوق وترفيه"] },
+    { name: "شرم الشيخ - مصر",       days: "6 أيام / 5 ليالٍ",  price: 1600, items: ["طيران", "منتجع شامل", "رحلة غوص"] }
+  ];
+  // =================================
+
+  const grid = document.getElementById('pkgGrid');
+  const sel = document.getElementById('pkg');
+  const fmt = n => n.toLocaleString('en-US');
+
+  PACKAGES.forEach((p, i) => {
+    grid.insertAdjacentHTML('beforeend', `
+      <article class="bg-white rounded-xl border border-slate-200 overflow-hidden flex flex-col">
+        <div class="bg-navy text-white px-5 py-6">
+          <h3 class="text-xl font-black">${p.name}</h3>
+          <p class="text-sky text-sm mt-1">${p.days}</p>
+        </div>
+        <ul class="px-5 py-4 space-y-2 text-slate2 flex-1">
+          ${p.items.map(t => `<li class="flex gap-2"><span class="text-steel font-bold">✓</span>${t}</li>`).join('')}
+        </ul>
+        <div class="px-5 pb-5">
+          <div class="mb-3"><span class="text-xs text-slate2">ابتداءً من </span><span class="text-2xl font-black text-navy">${fmt(p.price)}</span><span class="text-sm text-slate2"> ر.س</span></div>
+          <a href="#booking" data-i="${i}" class="book block text-center bg-steel hover:bg-navy text-white font-bold py-2.5 rounded-lg transition-colors">احجز الآن</a>
+        </div>
+      </article>`);
+    sel.insertAdjacentHTML('beforeend', `<option value="${p.name}">${p.name}</option>`);
+  });
+
+  // ===== باقات العمرة =====
+  const UMRAH = [
+    { name: "عمرة اقتصادية", days: "7 أيام / 6 ليالٍ",  price: 1950, items: ["طيران اقتصادي", "فندق 3 نجوم", "نقل بين مكة والمدينة"] },
+    { name: "عمرة مريحة",    days: "10 أيام / 9 ليالٍ", price: 3400, items: ["طيران مباشر", "فندق 4 نجوم قريب من الحرم", "مرشد ديني"] },
+    { name: "عمرة VIP",      days: "8 أيام / 7 ليالٍ",  price: 6900, items: ["فندق 5 نجوم بجوار الحرم", "نقل خاص", "إفطار وعشاء"] }
+  ];
+  const ugrid = document.getElementById('umrahGrid');
+  UMRAH.forEach(p => {
+    ugrid.insertAdjacentHTML('beforeend', `
+      <article class="bg-white rounded-xl border-2 border-sky/60 overflow-hidden flex flex-col">
+        <div class="bg-steel text-white px-5 py-6">
+          <h3 class="text-xl font-black">${p.name}</h3>
+          <p class="text-sky text-sm mt-1">${p.days}</p>
+        </div>
+        <ul class="px-5 py-4 space-y-2 text-slate2 flex-1">
+          ${p.items.map(t => `<li class="flex gap-2"><span class="text-steel font-bold">✓</span>${t}</li>`).join('')}
+        </ul>
+        <div class="px-5 pb-5">
+          <div class="mb-3"><span class="text-xs text-slate2">ابتداءً من </span><span class="text-2xl font-black text-navy">${fmt(p.price)}</span><span class="text-sm text-slate2"> ر.س</span></div>
+          <a href="#booking" data-name="${p.name}" class="book-umrah block text-center bg-sky hover:bg-navy hover:text-white text-navy font-bold py-2.5 rounded-lg transition-colors">احجز الآن</a>
+        </div>
+      </article>`);
+    sel.insertAdjacentHTML('beforeend', `<option value="${p.name}">${p.name}</option>`);
+  });
+  ugrid.addEventListener('click', e => {
+    const b = e.target.closest('.book-umrah');
+    if (b) sel.value = b.dataset.name;
+  });
+
+  // زر "احجز الآن" يختار الباقة تلقائياً ثم ينتقل للنموذج
+  grid.addEventListener('click', e => {
+    const b = e.target.closest('.book');
+    if (b) sel.selectedIndex = +b.dataset.i;
+  });
+
+  document.getElementById('bookForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const err = document.getElementById('err');
+    if (!name || !phone) { err.classList.remove('hidden'); return; }
+    err.classList.add('hidden');
+    const msg = `السلام عليكم، أرغب بحجز رحلة: ${sel.value}\nعدد المسافرين: ${document.getElementById('count').value}\nالاسم: ${name}\nرقم التواصل: ${phone}`;
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+  });
+</script>
+</body>
+</html>
